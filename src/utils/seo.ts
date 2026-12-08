@@ -472,3 +472,50 @@ export function getContactPageSchema() {
     },
   };
 }
+
+export function getTunnelGaramServiceSchema() {
+  const pageUrl = `${CANONICAL_BASE}/jasa/tunnel-garam/`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${pageUrl}#service`,
+    name: 'Jasa Pembuatan Tunnel Garam (Rumah Prisma Garam) Standar 4x12 m & 4x24 m',
+    alternateName: [
+      'Jasa Pembuatan Tunnel Garam',
+      'Kontraktor Rumah Prisma Garam',
+      'Greenhouse Garam Pesisir',
+      'Tunnel Garam 4x12 dan 4x24',
+    ],
+    serviceType: 'Konstruksi Tunnel Garam & Greenhouse Pesisir',
+    provider: { '@id': `${CANONICAL_BASE}/#business` },
+    image: `${CANONICAL_BASE}/images/greenhouse/tunnel-garam-greenhouse.webp`,
+    url: pageUrl,
+    areaServed: [
+      { '@type': 'AdministrativeArea', name: 'Jawa Timur' },
+      { '@type': 'Country', name: 'Indonesia' },
+    ],
+    description: 'Kontraktor rancang bangun tunnel garam (rumah prisma garam) ukuran standar 4x12 meter (48 m²) dan 4x24 meter (96 m²) dengan rangka lengkung anti-korosi air laut, plastik UV 200 mikron, dan meja geomembrane HDPE untuk produksi garam kualitas premium sepanjang tahun.',
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Paket Ukuran Standar Tunnel Garam Agro Prima Greenhouse',
+      itemListElement: [
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Tunnel Garam Standar Ukuran 4x12 Meter (48 m²)',
+            description: 'Modul standar 4x12 m untuk petani garam mandiri, lahan percontohan, dan klaster tambak modular dengan rangka anti-korosi, plastik UV 200 mikron 14%, dan geomembrane HDPE 0,5 mm.',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Tunnel Garam Standar Ukuran 4x24 Meter (96 m²)',
+            description: 'Modul komersial 4x24 m berkapasitas ganda untuk koperasi garam, tambak skala industri, dan sentra garam pesisir dengan struktur penguat angin dan ventilasi uap terarah.',
+          },
+        },
+      ],
+    },
+  };
+}

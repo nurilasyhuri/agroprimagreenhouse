@@ -39,3 +39,12 @@ export function generateGreenhouseQuoteUrl(params: GreenhouseQuoteParams): strin
     `Mohon info rincian perkiraan biaya dan tahapan survei selanjutnya. Terima kasih.`;
   return `${WHATSAPP_BASE}?text=${encodeURIComponent(text)}`;
 }
+
+export function generateTunnelGaramInquiryUrl(sizeLabel: string = '4x12 m / 4x24 m (Konsultasi)'): string {
+  const text = `Halo Agro Prima Greenhouse, saya ingin konsultasi & minta penawaran RAB pembuatan Tunnel Garam (Prisma Garam):\n` +
+    `• Pilihan Ukuran: ${sizeLabel}\n` +
+    `• Lokasi Tambak / Proyek: ...\n` +
+    `• Jumlah Unit Rencana: ...\n\n` +
+    `Mohon informasi spesifikasi material anti-korosi, estimasi biaya, dan jadwal pemasangan. Terima kasih.`;
+  return `${WHATSAPP_BASE}?text=${encodeURIComponent(text)}`;
+}
