@@ -4,7 +4,7 @@ description: 'Rincian estimasi biaya pembuatan greenhouse per m2 di Indonesia. B
 publishDate: '2 September 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'
 category: 'Panduan Konstruksi'
-tags: ['Biaya Greenhouse', 'RAB Greenhouse', 'Greenhouse Galvanis', 'Greenhouse Bambu', 'Greenhouse Baja Ringan']
+tags: ['Biaya Greenhouse', 'RAB Greenhouse', 'Greenhouse Galvanis', 'Greenhouse Bambu', 'Greenhouse Baja Ringan', 'jual plastik uv greenhouse', 'supplier insect net & paranet', 'jasa pasang plastik uv greenhouse', 'harga material greenhouse']
 heroImage: '/images/greenhouse/greenhouse-galvanis.webp'
 featured: true
 ---
@@ -63,3 +63,22 @@ Jika Anda sedang merencanakan pembangunan greenhouse untuk kebun komersial maupu
 1. Siapkan perkiraan ukuran panjang × lebar lahan Anda.
 2. Tentukan jenis tanaman yang akan dibudidayakan (sayuran hidroponik, melon, cabai, stroberi, dsb).
 3. Konsultasikan langsung bersama tim teknis **Agro Prima Greenhouse** melalui WhatsApp di **0851-8300-2070** untuk mendapatkan rekomendasi desain dan penawaran RAB transparan.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jual Plastik UV, Insect Net & Jasa Pemasangan Atap Greenhouse
+
+Membutuhkan **supplier plastik UV greenhouse 14%**, **jual insect net & shading net**, atau **jasa penggantian atap plastik UV greenhouse**? **Agro Prima Greenhouse** menyediakan material standar industri lengkap dengan spring clip dan profil alumunium/galvanis.
+
+- **Jual Plastik UV 200 Mikron, Insect Net & Paranet**: Material asli tahan panas dan cuaca ekstrem untuk umur pakai panjang.
+- **Jasa Pemasangan & Penggantian Atap Greenhouse**: Tarikan kencang, rapi, dan anti robek menggunakan sistem lock profile.
+- **Harga Grosir Material & Pengiriman Seluruh Indonesia**: Cocok untuk perawatan berkala maupun pembangunan greenhouse baru.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga plastik UV greenhouse dan jasa pemasangannya per m²?**
+Harga tergantung ketebalan plastik UV, mesh insect net, kebutuhan profil spring clip, dan luasan atap. Hubungi tim Agro Prima Greenhouse untuk penawaran material atau paket terima beres.
+
+**Apakah bisa pesan material greenhouse saja untuk dikirim ke luar kota?**
+Ya, kami melayani pembelian material greenhouse satuan roll maupun paket lengkap dengan pengiriman kargo ke seluruh Indonesia.

@@ -4,7 +4,7 @@ description: 'Panduan teknis pemasangan sistem evaporative cooling pad dan exhau
 publishDate: '01 November 2026'
 author: 'Tim Teknis Agro Prima Greenhouse'
 category: 'Sistem Iklim & Otomasi'
-tags: ["cooling pad greenhouse","exhaust fan greenhouse","ventilasi greenhouse","suhu greenhouse"]
+tags: ["cooling pad greenhouse", "exhaust fan greenhouse", "ventilasi greenhouse", "suhu greenhouse", "jasa instalasi irigasi greenhouse", "jual sistem fertigasi hidroponik", "harga paket irigasi tetes", "kontraktor greenhouse otomatis"]
 heroImage: 'https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=1200&q=80'
 ---
 
@@ -104,3 +104,22 @@ Optimalkan produktivitas panen Anda dengan rekayasa mikroklimat presisi bersama 
   ]
 }
 ```
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Instalasi Irigasi Tetes, Fertigasi & Harga Paket Greenhouse
+
+Ingin memasang sistem penyiraman presisi? **Agro Prima Greenhouse** melayani **jasa instalasi irigasi tetes greenhouse**, **pembuatan sistem fertigasi otomatis**, dan **pengadaan peralatan hidroponik komersial** dengan kalibrasi debit akurat.
+
+- **Jasa Instalasi Irigasi Tetes & Stick Dripper**: Distribusi air dan nutrisi AB Mix seragam dari pangkal hingga ujung baris.
+- **Otomasi Timer, Pompa & Sensor EC/pH**: Menghemat tenaga kerja dan mencegah pemborosan pupuk di dalam greenhouse.
+- **Harga Paket Fertigasi Sesuai Luas Greenhouse**: Tersedia untuk skala riset, komersial melon/tomat/stroberi, hingga agrowisata.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa biaya jasa instalasi irigasi tetes dan fertigasi greenhouse?**
+Biaya instalasi dihitung berdasarkan jumlah populasi tanaman, luas greenhouse, jenis pompa, dan fitur otomasi timer/sensor. Tim kami siap menyusun RAB lengkap sesuai desain kebun Anda.
+
+**Apakah jasa instalasi irigasi bisa digabung dengan pembuatan konstruksi greenhouse?**
+Bisa. Agro Prima Greenhouse melayani paket turnkey mulai dari bangun struktur greenhouse hingga sistem fertigasi siap tanam.

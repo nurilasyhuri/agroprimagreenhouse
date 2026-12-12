@@ -4,7 +4,7 @@ description: 'Bandingkan rangka greenhouse baja ringan vs pipa galvanis hot-dip.
 publishDate: '3 Oktober 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'
 category: 'Panduan Konstruksi'
-tags: ['Greenhouse Baja Ringan', 'Greenhouse Galvanis', 'Rangka Greenhouse', 'Biaya Greenhouse', 'Kontraktor Greenhouse']
+tags: ['Greenhouse Baja Ringan', 'Greenhouse Galvanis', 'Rangka Greenhouse', 'Biaya Greenhouse', 'Kontraktor Greenhouse', 'jasa pembuatan greenhouse', 'kontraktor greenhouse profesional', 'harga pembuatan greenhouse per m2', 'jasa bangun greenhouse galvanis']
 heroImage: '/images/greenhouse/greenhouse-baja-ringan.webp'
 featured: true
 ---
@@ -80,3 +80,22 @@ Berapapun ukuran lahan Anda, tim ahli **Agro Prima Greenhouse** siap membantu me
 
 * Coba hitung simulasi anggaran Anda langsung menggunakan [Kalkulator RAB Greenhouse Online](/jasa/pembuatan-greenhouse/#kalkulator).
 * Diskusikan denah lahan Anda bersama konsultan kami via WhatsApp di **0851-8300-2070** untuk survei lokasi dan rancangan teknis terbaik.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Pembuatan Greenhouse, Kontraktor & Harga Bangun per m²
+
+Sedang mencari **jasa pembuatan greenhouse profesional** dan **kontraktor greenhouse berpengalaman**? **Agro Prima Greenhouse** melayani desain struktur, fabrikasi rangka pipa galvanis/baja ringan, hingga pembangunan greenhouse komersial dan riset siap pakai di seluruh Indonesia.
+
+- **Jasa Pembuatan Greenhouse Pipa Galvanis & Bambu/Baja Ringan**: Struktur kokoh, anti karat, tahan terpaan angin dan hujan lebat.
+- **Desain Custom Sesuai Komoditas**: Optimal untuk melon premium, hidroponik, pembibitan, anggrek, hingga proyek sekolah/instansi.
+- **Estimasi Harga Pembuatan Greenhouse per m² Transparan**: Lengkap dengan RAB material, jadwal pengerjaan, dan garansi struktur.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga jasa pembuatan greenhouse per m² di Agro Prima Greenhouse?**
+Harga pembuatan greenhouse per m² bergantung pada tipe konstruksi (tunnel, piggyback, multispan), material rangka galvanis, dan kelengkapan sistem irigasi/pendingin. Kami menyediakan konsultasi dan estimasi RAB gratis.
+
+**Apakah Agro Prima Greenhouse melayani pembangunan di luar Pulau Jawa?**
+Ya, tim kontraktor kami berpengalaman mengerjakan proyek pembuatan greenhouse di Jawa, Sumatera, Kalimantan, Sulawesi, Bali, hingga Indonesia Timur.

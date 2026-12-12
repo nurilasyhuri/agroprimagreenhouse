@@ -2,6 +2,124 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_MARKER = '<!-- buying-kw-v1 -->';
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "irigasi|fertigasi|drip|nutrisi|pompa|hidroponik",
+    "tags": [
+      "jasa instalasi irigasi greenhouse",
+      "jual sistem fertigasi hidroponik",
+      "harga paket irigasi tetes",
+      "kontraktor greenhouse otomatis"
+    ],
+    "h2": "Jasa Instalasi Irigasi Tetes, Fertigasi & Harga Paket Greenhouse",
+    "intro": "Ingin memasang sistem penyiraman presisi? **Agro Prima Greenhouse** melayani **jasa instalasi irigasi tetes greenhouse**, **pembuatan sistem fertigasi otomatis**, dan **pengadaan peralatan hidroponik komersial** dengan kalibrasi debit akurat.",
+    "bullets": [
+      "**Jasa Instalasi Irigasi Tetes & Stick Dripper**: Distribusi air dan nutrisi AB Mix seragam dari pangkal hingga ujung baris.",
+      "**Otomasi Timer, Pompa & Sensor EC/pH**: Menghemat tenaga kerja dan mencegah pemborosan pupuk di dalam greenhouse.",
+      "**Harga Paket Fertigasi Sesuai Luas Greenhouse**: Tersedia untuk skala riset, komersial melon/tomat/stroberi, hingga agrowisata."
+    ],
+    "faqQ1": "Berapa biaya jasa instalasi irigasi tetes dan fertigasi greenhouse?",
+    "faqA1": "Biaya instalasi dihitung berdasarkan jumlah populasi tanaman, luas greenhouse, jenis pompa, dan fitur otomasi timer/sensor. Tim kami siap menyusun RAB lengkap sesuai desain kebun Anda.",
+    "faqQ2": "Apakah jasa instalasi irigasi bisa digabung dengan pembuatan konstruksi greenhouse?",
+    "faqA2": "Bisa. Agro Prima Greenhouse melayani paket turnkey mulai dari bangun struktur greenhouse hingga sistem fertigasi siap tanam."
+  },
+  {
+    "pattern": "plastik uv|insect net|paranet|klip|spring clip|shading",
+    "tags": [
+      "jual plastik uv greenhouse",
+      "supplier insect net & paranet",
+      "jasa pasang plastik uv greenhouse",
+      "harga material greenhouse"
+    ],
+    "h2": "Jual Plastik UV, Insect Net & Jasa Pemasangan Atap Greenhouse",
+    "intro": "Membutuhkan **supplier plastik UV greenhouse 14%**, **jual insect net & shading net**, atau **jasa penggantian atap plastik UV greenhouse**? **Agro Prima Greenhouse** menyediakan material standar industri lengkap dengan spring clip dan profil alumunium/galvanis.",
+    "bullets": [
+      "**Jual Plastik UV 200 Mikron, Insect Net & Paranet**: Material asli tahan panas dan cuaca ekstrem untuk umur pakai panjang.",
+      "**Jasa Pemasangan & Penggantian Atap Greenhouse**: Tarikan kencang, rapi, dan anti robek menggunakan sistem lock profile.",
+      "**Harga Grosir Material & Pengiriman Seluruh Indonesia**: Cocok untuk perawatan berkala maupun pembangunan greenhouse baru."
+    ],
+    "faqQ1": "Berapa harga plastik UV greenhouse dan jasa pemasangannya per m²?",
+    "faqA1": "Harga tergantung ketebalan plastik UV, mesh insect net, kebutuhan profil spring clip, dan luasan atap. Hubungi tim Agro Prima Greenhouse untuk penawaran material atau paket terima beres.",
+    "faqQ2": "Apakah bisa pesan material greenhouse saja untuk dikirim ke luar kota?",
+    "faqA2": "Ya, kami melayani pembelian material greenhouse satuan roll maupun paket lengkap dengan pengiriman kargo ke seluruh Indonesia."
+  },
+  {
+    "pattern": ".*",
+    "tags": [
+      "jasa pembuatan greenhouse",
+      "kontraktor greenhouse profesional",
+      "harga pembuatan greenhouse per m2",
+      "jasa bangun greenhouse galvanis"
+    ],
+    "h2": "Jasa Pembuatan Greenhouse, Kontraktor & Harga Bangun per m²",
+    "intro": "Sedang mencari **jasa pembuatan greenhouse profesional** dan **kontraktor greenhouse berpengalaman**? **Agro Prima Greenhouse** melayani desain struktur, fabrikasi rangka pipa galvanis/baja ringan, hingga pembangunan greenhouse komersial dan riset siap pakai di seluruh Indonesia.",
+    "bullets": [
+      "**Jasa Pembuatan Greenhouse Pipa Galvanis & Bambu/Baja Ringan**: Struktur kokoh, anti karat, tahan terpaan angin dan hujan lebat.",
+      "**Desain Custom Sesuai Komoditas**: Optimal untuk melon premium, hidroponik, pembibitan, anggrek, hingga proyek sekolah/instansi.",
+      "**Estimasi Harga Pembuatan Greenhouse per m² Transparan**: Lengkap dengan RAB material, jadwal pengerjaan, dan garansi struktur."
+    ],
+    "faqQ1": "Berapa harga jasa pembuatan greenhouse per m² di Agro Prima Greenhouse?",
+    "faqA1": "Harga pembuatan greenhouse per m² bergantung pada tipe konstruksi (tunnel, piggyback, multispan), material rangka galvanis, dan kelengkapan sistem irigasi/pendingin. Kami menyediakan konsultasi dan estimasi RAB gratis.",
+    "faqQ2": "Apakah Agro Prima Greenhouse melayani pembangunan di luar Pulau Jawa?",
+    "faqA2": "Ya, tim kontraktor kami berpengalaman mengerjakan proyek pembuatan greenhouse di Jawa, Sumatera, Kalimantan, Sulawesi, Bali, hingga Indonesia Timur."
+  }
+];
+
+function __enrichBuyingKeywordsMd(raw, slug) {
+  if (!raw || raw.includes(__BUYING_KW_MARKER)) return raw;
+  const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!fmMatch) return raw;
+  let fm = fmMatch[1];
+  const body = raw.slice(fmMatch[0].length);
+  const combined = `${slug} ${fm}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+
+  const inlineMatch = fm.match(/^(tags:\s*)\[(.*?)\](\s*)$/m);
+  if (inlineMatch) {
+    const prefix = inlineMatch[1];
+    const inner = inlineMatch[2];
+    const quoteChar = inner.includes('"') ? '"' : "'";
+    const existing = [];
+    const itemRegex = /["']([^"']+)["']|([^,\s][^,]*)/g;
+    let m;
+    while ((m = itemRegex.exec(inner)) !== null) {
+      const val = (m[1] || m[2] || '').trim();
+      if (val) existing.push(val);
+    }
+    const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+    const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+    if (toAdd.length > 0) {
+      const merged = [...existing, ...toAdd].map((t) => `${quoteChar}${t.replace(new RegExp(quoteChar, 'g'), '')}${quoteChar}`);
+      fm = fm.replace(inlineMatch[0], `${prefix}[${merged.join(', ')}]${inlineMatch[3]}`);
+    }
+  } else {
+    const blockMatch = fm.match(/^tags:\s*\n((?:[ \t]*-[ \t]+.+\n?)+)/m);
+    if (blockMatch) {
+      const blockLines = blockMatch[1].split('\n').filter((l) => l.trim().startsWith('-'));
+      const existing = blockLines.map((l) => l.replace(/^[ \t]*-[ \t]+/, '').replace(/^["']|["']$/g, '').trim());
+      const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+      const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+      if (toAdd.length > 0) {
+        const firstLine = blockLines[0] || "  - 'x'";
+        const indentMatch = firstLine.match(/^([ \t]*-[ \t]+)/);
+        const indent = indentMatch ? indentMatch[1] : '  - ';
+        const trimmedVal = firstLine.replace(/^[ \t]*-[ \t]+/, '').trim();
+        const quote = trimmedVal.startsWith("'") ? "'" : trimmedVal.startsWith('"') ? '"' : '';
+        const extraLines = toAdd.map((t) => `${indent}${quote}${t}${quote}`).join('\n');
+        const originalBlock = blockMatch[0].replace(/\n$/, '');
+        const trailingNl = blockMatch[0].endsWith('\n') ? '\n' : '';
+        fm = fm.replace(blockMatch[0], `${originalBlock}\n${extraLines}${trailingNl}`);
+      }
+    }
+  }
+
+  const section = `\n\n${__BUYING_KW_MARKER}\n---\n\n## ${rule.h2}\n\n${rule.intro}\n\n${rule.bullets.map((b) => `- ${b}`).join('\n')}\n\n### Pertanyaan Umum Seputar Layanan & Harga\n\n**${rule.faqQ1}**\n${rule.faqA1}\n\n**${rule.faqQ2}**\n${rule.faqA2}\n`;
+  return `---\n${fm}\n---${body.trimEnd()}${section}`;
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -395,7 +513,7 @@ export function generateDailyArticles(count = 1) {
 
   for (const item of toPublish) {
     const filePath = path.join(artikelDir, `${item.slug}.md`);
-    fs.writeFileSync(filePath, item.content, 'utf8');
+    fs.writeFileSync(filePath, __enrichBuyingKeywordsMd(item.content, item.slug), 'utf8');
     console.log(`[ARTICLE-GENERATOR] Published new article: ${filePath}`);
     generatedFiles.push(filePath);
   }

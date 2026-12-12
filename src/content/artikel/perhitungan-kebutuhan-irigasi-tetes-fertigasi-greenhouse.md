@@ -4,7 +4,7 @@ description: 'Panduan teknis menghitung debit air harian, kapasitas pompa, diame
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'
 category: 'Irigasi & Fertigasi'
-tags: ['Irigasi Tetes', 'Fertigasi Greenhouse', 'Selang Drip 16mm', 'Pompa Fertigasi', 'Smart Farming']
+tags: ['Irigasi Tetes', 'Fertigasi Greenhouse', 'Selang Drip 16mm', 'Pompa Fertigasi', 'Smart Farming', 'jasa instalasi irigasi greenhouse', 'jual sistem fertigasi hidroponik', 'harga paket irigasi tetes', 'kontraktor greenhouse otomatis']
 heroImage: '/images/greenhouse/selang-drip.webp'
 featured: false
 ---
@@ -78,3 +78,22 @@ Konsultasikan blueprint irigasi fertigasi kebun Anda bersama tim mekanikal hidro
 
 - **WhatsApp Konsultasi:** [0851-8300-2070](https://wa.me/6285183002070?text=Halo%20Agro%20Prima,%20saya%20ingin%20konsultasi%20instalasi%20irigasi%20tetes%20fertigasi)
 - **Produk Terkait:** [Beli Selang Drip 16mm](/produk/selang-drip-irigasi-16mm/) | [Smart Farming Controller](/produk/smart-farming-iot-greenhouse/)
+
+<!-- buying-kw-v1 -->
+---
+
+## Jasa Instalasi Irigasi Tetes, Fertigasi & Harga Paket Greenhouse
+
+Ingin memasang sistem penyiraman presisi? **Agro Prima Greenhouse** melayani **jasa instalasi irigasi tetes greenhouse**, **pembuatan sistem fertigasi otomatis**, dan **pengadaan peralatan hidroponik komersial** dengan kalibrasi debit akurat.
+
+- **Jasa Instalasi Irigasi Tetes & Stick Dripper**: Distribusi air dan nutrisi AB Mix seragam dari pangkal hingga ujung baris.
+- **Otomasi Timer, Pompa & Sensor EC/pH**: Menghemat tenaga kerja dan mencegah pemborosan pupuk di dalam greenhouse.
+- **Harga Paket Fertigasi Sesuai Luas Greenhouse**: Tersedia untuk skala riset, komersial melon/tomat/stroberi, hingga agrowisata.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa biaya jasa instalasi irigasi tetes dan fertigasi greenhouse?**
+Biaya instalasi dihitung berdasarkan jumlah populasi tanaman, luas greenhouse, jenis pompa, dan fitur otomasi timer/sensor. Tim kami siap menyusun RAB lengkap sesuai desain kebun Anda.
+
+**Apakah jasa instalasi irigasi bisa digabung dengan pembuatan konstruksi greenhouse?**
+Bisa. Agro Prima Greenhouse melayani paket turnkey mulai dari bangun struktur greenhouse hingga sistem fertigasi siap tanam.
