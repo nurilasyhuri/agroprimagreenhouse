@@ -1,5 +1,5 @@
 ---
-title: 'Pembuatan Greenhouse Baja Ringan Efisien Sayuran Hidroponik NFT di Lembang & Bandung Barat: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Instalasi & Paket Pembuatan Greenhouse Baja Ringan Efisien Sayuran Hidroponik NFT di Lembang & Bandung Barat: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa greenhouse baja ringan hidroponik profesional di Lembang & Bandung Barat, Jawa Barat (1.100 – 1.500 mdpl (Hawa sejuk dingin)). Spesialis budidaya paprika hidroponik ekspor, bunga krisan potong, tomat ceri, dan brokoli dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '23 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

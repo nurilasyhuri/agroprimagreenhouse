@@ -1,5 +1,5 @@
 ---
-title: 'Konstruksi Greenhouse Rangka Bambu Petung Treatment Awet 10 Tahun di Cianjur & Sukabumi: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Pembuatan & Kontraktor Konstruksi Greenhouse Rangka Bambu Petung Treatment Awet 10 Tahun di Cianjur & Sukabumi: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa greenhouse bambu petung awet profesional di Cianjur & Sukabumi, Jawa Barat (600 – 1.200 mdpl (Kaki Gunung Gede)). Spesialis budidaya sayuran hidroponik instalasi NFT komersial dan melon golden aroma sultan dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '11 Desember 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

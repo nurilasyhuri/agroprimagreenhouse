@@ -1,5 +1,5 @@
 ---
-title: 'Konstruksi Tunnel Garam Plastik UV & Solar Dome Dryer Efisiensi Tinggi di Pangalengan & Garut: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jual & Jasa Pasang Konstruksi Tunnel Garam Plastik UV & Solar Dome Dryer Efisiensi Tinggi di Pangalengan & Garut: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa tunnel garam geomembran solar dryer profesional di Pangalengan & Garut, Jawa Barat (1.000 – 1.600 mdpl (Pegunungan vulkanik)). Spesialis budidaya benih kentang bebas virus (G0/G1), sayuran daun premium, dan stroberi dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '4 Desember 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

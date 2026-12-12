@@ -1,5 +1,5 @@
 ---
-title: 'Greenhouse Baja Ringan vs Pipa Galvanis: Perbandingan Biaya, Kekuatan & Umur Pakai'
+title: 'Jasa Pembuatan & Kontraktor Greenhouse Baja Ringan vs Pipa Galvanis: Perbandingan Biaya, Kekuatan & Umur Pakai'
 description: 'Bandingkan rangka greenhouse baja ringan vs pipa galvanis hot-dip. Analisis kekuatan beban angin tropis, risiko korosi, kecepatan pasang, dan efisiensi investasi jangka panjang.'
 publishDate: '3 Oktober 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

@@ -1,5 +1,5 @@
 ---
-title: 'Instalasi Sistem Fertigasi Tetes Dutch Bucket Paprika & Melon Golden di Malang & Batu: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Instalasi & Paket Sistem Fertigasi Tetes Dutch Bucket Paprika & Melon Golden di Malang & Batu: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa sistem dutch bucket fertigasi tetes profesional di Malang & Batu, Jawa Timur (700 – 1.400 mdpl (Hawa sejuk)). Spesialis budidaya melon hidroponik premium, paprika, sayuran salad, dan agrowisata petik stroberi dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '21 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

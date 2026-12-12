@@ -1,5 +1,5 @@
 ---
-title: 'Pembuatan Greenhouse Baja Ringan Efisien Sayuran Hidroponik NFT di Pangalengan & Garut: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Instalasi & Paket Pembuatan Greenhouse Baja Ringan Efisien Sayuran Hidroponik NFT di Pangalengan & Garut: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa greenhouse baja ringan hidroponik profesional di Pangalengan & Garut, Jawa Barat (1.000 – 1.600 mdpl (Pegunungan vulkanik)). Spesialis budidaya benih kentang bebas virus (G0/G1), sayuran daun premium, dan stroberi dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '30 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

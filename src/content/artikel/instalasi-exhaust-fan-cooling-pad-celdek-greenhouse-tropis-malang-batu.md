@@ -1,5 +1,5 @@
 ---
-title: 'Instalasi Sistem Exhaust Fan 50 Inch & Cooling Pad CelDek Iklim Mikro di Malang & Batu: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Pembuatan & Kontraktor Instalasi Sistem Exhaust Fan 50 Inch & Cooling Pad CelDek Iklim Mikro di Malang & Batu: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa exhaust fan cooling pad greenhouse profesional di Malang & Batu, Jawa Timur (700 – 1.400 mdpl (Hawa sejuk)). Spesialis budidaya melon hidroponik premium, paprika, sayuran salad, dan agrowisata petik stroberi dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '18 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

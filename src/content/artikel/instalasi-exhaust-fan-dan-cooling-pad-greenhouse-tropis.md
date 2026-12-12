@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Instalasi Exhaust Fan & Evaporative Cooling Pad Greenhouse Tropis'
+title: 'Jasa Pembuatan & Kontraktor Instalasi Exhaust Fan & Evaporative Cooling Pad Greenhouse Tropis'
 description: 'Panduan teknis pemasangan sistem evaporative cooling pad dan exhaust fan greenhouse: perhitungan CFM debit udara, tekanan statis, dan penempatan pompa air sirkulasi.'
 publishDate: '01 November 2026'
 author: 'Tim Teknis Agro Prima Greenhouse'

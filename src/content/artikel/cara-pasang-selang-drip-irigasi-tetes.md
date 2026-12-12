@@ -1,5 +1,5 @@
 ---
-title: 'Cara Pasang Selang Drip Irigasi Tetes untuk Kebun Cabai & Melon'
+title: 'Jasa Instalasi & Paket Selang Drip Irigasi Tetes untuk Kebun Cabai & Melon'
 description: 'Panduan lengkap cara memasang selang drip irigasi 16mm di bawah mulsa. Hemat air hingga 60%, distribusi pupuk fertigasi merata ke seluruh tanaman.'
 publishDate: '8 September 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

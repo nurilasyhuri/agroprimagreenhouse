@@ -1,5 +1,5 @@
 ---
-title: 'Sistem Otomasi Fertigasi IoT: Kontrol EC & pH Otomatis Greenhouse Komersial'
+title: 'Jasa Instalasi & Paket Sistem Otomasi Fertigasi IoT: Kontrol EC & pH Otomatis Greenhouse Komersial'
 description: 'Panduan penerapan sistem fertigasi otomatis berbasis IoT di greenhouse modern: dosing pump presisi, probe sensor EC dan pH industri, serta penjadwalan irigasi presisi.'
 publishDate: '03 November 2026'
 author: 'Tim Teknis Agro Prima Greenhouse'

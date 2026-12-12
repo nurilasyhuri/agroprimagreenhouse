@@ -1,5 +1,5 @@
 ---
-title: 'Konstruksi Greenhouse Rangka Bambu Petung Treatment Awet 10 Tahun di Malang & Batu: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Pembuatan & Kontraktor Konstruksi Greenhouse Rangka Bambu Petung Treatment Awet 10 Tahun di Malang & Batu: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa greenhouse bambu petung awet profesional di Malang & Batu, Jawa Timur (700 – 1.400 mdpl (Hawa sejuk)). Spesialis budidaya melon hidroponik premium, paprika, sayuran salad, dan agrowisata petik stroberi dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '20 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

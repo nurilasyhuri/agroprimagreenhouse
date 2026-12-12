@@ -1,5 +1,5 @@
 ---
-title: 'Panduan Memilih Kasa Insect Net 50 Mesh: Proteksi Hama Kutu Kebul & Ventilasi'
+title: 'Jual & Jasa Pasang: Memilih Kasa Insect Net 50 Mesh: Proteksi Hama Kutu Kebul & Ventilasi'
 description: 'Spesifikasi teknis pemilihan insect net 50 mesh untuk dinding greenhouse. Menangkal kutu kebul Bemisia tabaci, menjaga aerasi suhu mikro, dan teknik pasang profil lock.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

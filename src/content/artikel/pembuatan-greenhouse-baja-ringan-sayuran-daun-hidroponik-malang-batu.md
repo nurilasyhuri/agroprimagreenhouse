@@ -1,5 +1,5 @@
 ---
-title: 'Pembuatan Greenhouse Baja Ringan Efisien Sayuran Hidroponik NFT di Malang & Batu: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Instalasi & Paket Pembuatan Greenhouse Baja Ringan Efisien Sayuran Hidroponik NFT di Malang & Batu: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa greenhouse baja ringan hidroponik profesional di Malang & Batu, Jawa Timur (700 – 1.400 mdpl (Hawa sejuk)). Spesialis budidaya melon hidroponik premium, paprika, sayuran salad, dan agrowisata petik stroberi dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '16 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

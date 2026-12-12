@@ -1,5 +1,5 @@
 ---
-title: 'Konstruksi Tunnel Garam Plastik UV & Solar Dome Dryer Efisiensi Tinggi di Malang & Batu: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jual & Jasa Pasang Konstruksi Tunnel Garam Plastik UV & Solar Dome Dryer Efisiensi Tinggi di Malang & Batu: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa tunnel garam geomembran solar dryer profesional di Malang & Batu, Jawa Timur (700 – 1.400 mdpl (Hawa sejuk)). Spesialis budidaya melon hidroponik premium, paprika, sayuran salad, dan agrowisata petik stroberi dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '19 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

@@ -1,5 +1,5 @@
 ---
-title: 'Greenhouse Kaca Tempered vs Polikarbonat untuk Agrowisata & Riset Komersial'
+title: 'Jasa Pembuatan & Kontraktor Greenhouse Kaca Tempered vs Polikarbonat untuk Agrowisata & Riset Komersial'
 description: 'Komparasi teknis greenhouse kaca tempered vs polikarbonat untuk destinasi agrowisata dan laboratorium riset: transmisi cahaya, kekuatan struktur, dan biaya investasi.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Teknis Agro Prima Greenhouse'

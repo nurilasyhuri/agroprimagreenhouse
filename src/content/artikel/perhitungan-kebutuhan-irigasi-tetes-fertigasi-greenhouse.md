@@ -1,5 +1,5 @@
 ---
-title: 'Cara Menghitung Kebutuhan Debit Air & Pompa Irigasi Tetes Fertigasi Greenhouse'
+title: 'Jasa Instalasi & Paket: Kebutuhan Debit Air & Pompa Irigasi Tetes Fertigasi Greenhouse'
 description: 'Panduan teknis menghitung debit air harian, kapasitas pompa, diameter pipa utama, dan kalibrasi stick dripper irigasi tetes greenhouse hidroponik.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

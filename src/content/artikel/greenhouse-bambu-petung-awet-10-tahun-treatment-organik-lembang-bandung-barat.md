@@ -1,5 +1,5 @@
 ---
-title: 'Konstruksi Greenhouse Rangka Bambu Petung Treatment Awet 10 Tahun di Lembang & Bandung Barat: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Pembuatan & Kontraktor Konstruksi Greenhouse Rangka Bambu Petung Treatment Awet 10 Tahun di Lembang & Bandung Barat: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa greenhouse bambu petung awet profesional di Lembang & Bandung Barat, Jawa Barat (1.100 – 1.500 mdpl (Hawa sejuk dingin)). Spesialis budidaya paprika hidroponik ekspor, bunga krisan potong, tomat ceri, dan brokoli dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '27 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

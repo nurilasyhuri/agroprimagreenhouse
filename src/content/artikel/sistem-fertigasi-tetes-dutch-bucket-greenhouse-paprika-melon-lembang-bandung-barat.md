@@ -1,5 +1,5 @@
 ---
-title: 'Instalasi Sistem Fertigasi Tetes Dutch Bucket Paprika & Melon Golden di Lembang & Bandung Barat: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Instalasi & Paket Sistem Fertigasi Tetes Dutch Bucket Paprika & Melon Golden di Lembang & Bandung Barat: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa sistem dutch bucket fertigasi tetes profesional di Lembang & Bandung Barat, Jawa Barat (1.100 – 1.500 mdpl (Hawa sejuk dingin)). Spesialis budidaya paprika hidroponik ekspor, bunga krisan potong, tomat ceri, dan brokoli dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '28 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

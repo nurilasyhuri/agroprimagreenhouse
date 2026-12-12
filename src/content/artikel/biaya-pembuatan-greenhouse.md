@@ -1,5 +1,5 @@
 ---
-title: 'Biaya Pembuatan Greenhouse per Meter: Panduan Hitung RAB Lengkap'
+title: 'Jasa Pembuatan & Kontraktor: Biaya Pembuatan Greenhouse per Meter: Panduan Hitung RAB Lengkap'
 description: 'Rincian estimasi biaya pembuatan greenhouse per m2 di Indonesia. Bandingkan RAB rangka bambu, baja ringan, pipa galvanis hot-dip, & material plastik UV 200 mikron.'
 publishDate: '2 September 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

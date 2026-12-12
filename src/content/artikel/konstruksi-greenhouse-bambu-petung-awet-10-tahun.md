@@ -1,5 +1,5 @@
 ---
-title: 'Standar Konstruksi Greenhouse Bambu Petung Awet Bertahun-tahun: Solusi Hemat Petani'
+title: 'Jasa Pembuatan & Kontraktor Konstruksi Greenhouse Bambu Petung Awet Bertahun-tahun: Solusi Hemat Petani'
 description: 'Teknik rancang bangun greenhouse bambu petung berbiaya ekonomis namun kokoh. Metode pengawetan rendam boraks anti bubuk, pondasi umpak cor, dan instalasi plastik UV.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

@@ -1,5 +1,5 @@
 ---
-title: 'Cara Memasang Plastik UV Greenhouse agar Kencang & Tidak Robek'
+title: 'Jual & Jasa Pasang Plastik UV Greenhouse agar Kencang & Tidak Robek'
 description: 'Panduan teknik memasang plastik UV greenhouse 200 mikron menggunakan spring clip dan profil lock C. Atap kencang rapi, tahan angin badai, awet hingga 5 tahun.'
 publishDate: '10 September 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

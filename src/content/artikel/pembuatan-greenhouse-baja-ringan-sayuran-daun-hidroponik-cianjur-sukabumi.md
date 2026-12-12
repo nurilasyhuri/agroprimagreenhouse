@@ -1,5 +1,5 @@
 ---
-title: 'Pembuatan Greenhouse Baja Ringan Efisien Sayuran Hidroponik NFT di Cianjur & Sukabumi: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Instalasi & Paket Pembuatan Greenhouse Baja Ringan Efisien Sayuran Hidroponik NFT di Cianjur & Sukabumi: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa greenhouse baja ringan hidroponik profesional di Cianjur & Sukabumi, Jawa Barat (600 – 1.200 mdpl (Kaki Gunung Gede)). Spesialis budidaya sayuran hidroponik instalasi NFT komersial dan melon golden aroma sultan dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '7 Desember 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

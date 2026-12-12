@@ -1,5 +1,5 @@
 ---
-title: 'Instalasi Sistem Exhaust Fan 50 Inch & Cooling Pad CelDek Iklim Mikro di Lembang & Bandung Barat: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jasa Pembuatan & Kontraktor Instalasi Sistem Exhaust Fan 50 Inch & Cooling Pad CelDek Iklim Mikro di Lembang & Bandung Barat: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa exhaust fan cooling pad greenhouse profesional di Lembang & Bandung Barat, Jawa Barat (1.100 – 1.500 mdpl (Hawa sejuk dingin)). Spesialis budidaya paprika hidroponik ekspor, bunga krisan potong, tomat ceri, dan brokoli dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '25 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'

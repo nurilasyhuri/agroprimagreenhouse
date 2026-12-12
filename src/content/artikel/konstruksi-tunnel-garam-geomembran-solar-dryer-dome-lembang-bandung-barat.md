@@ -1,5 +1,5 @@
 ---
-title: 'Konstruksi Tunnel Garam Plastik UV & Solar Dome Dryer Efisiensi Tinggi di Lembang & Bandung Barat: Desain Kokoh & Efisiensi Panen Maksimal'
+title: 'Jual & Jasa Pasang Konstruksi Tunnel Garam Plastik UV & Solar Dome Dryer Efisiensi Tinggi di Lembang & Bandung Barat: Desain Kokoh & Efisiensi Panen Maksimal'
 description: 'Jasa tunnel garam geomembran solar dryer profesional di Lembang & Bandung Barat, Jawa Barat (1.100 – 1.500 mdpl (Hawa sejuk dingin)). Spesialis budidaya paprika hidroponik ekspor, bunga krisan potong, tomat ceri, dan brokoli dengan rangka presisi tahan angin dan garansi struktur.'
 publishDate: '26 November 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'
