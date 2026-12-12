@@ -70,7 +70,7 @@ Tingkatkan keseragaman panen dan efisiensi pupuk hingga 30% menggunakan teknolog
 
 - **Perencanaan Greenhouse Lengkap**: [Jasa Pembuatan Greenhouse Modern](/jasa/pembuatan-greenhouse/)
 - **Sistem Irigasi Manual vs Otomatis**: [Perhitungan Kebutuhan Irigasi Tetes Fertigasi](/artikel/perhitungan-kebutuhan-irigasi-tetes-fertigasi-greenhouse/)
-- **Hubungi Konsultan IoT via WhatsApp**: [WhatsApp 0857-4188-3391](https://wa.me/6285741883391?text=Halo%20Agro%20Prima%20Greenhouse,%20saya%20tertarik%20konsultasi%20mesin%20fertigasi%20otomatis%20IoT)
+- **Hubungi Konsultan IoT via WhatsApp**: [WhatsApp 0851-8300-2070](https://wa.me/6285183002070?text=Halo%20Agro%20Prima%20Greenhouse,%20saya%20tertarik%20konsultasi%20mesin%20fertigasi%20otomatis%20IoT)
 
 ```json
 {

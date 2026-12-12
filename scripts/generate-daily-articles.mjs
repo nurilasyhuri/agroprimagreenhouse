@@ -464,7 +464,7 @@ Percayakan rancang bangun greenhouse pertanian modern Anda di wilayah **${hub.na
 
 - **Katalog Material & Part**: [Lihat Perlengkapan Greenhouse](/produk/)
 - **Portofolio Proyek Nyata**: [Dokumentasi Proyek Greenhouse Se-Indonesia](/proyek/)
-- **Konsultasi WhatsApp**: [Hubungi Tim Konstruksi (0857-4188-3391)](https://wa.me/6285741883391?text=${encodeURIComponent(`Halo Agro Prima Greenhouse, saya ingin konsultasi kebutuhan ${archetype.serviceTitle} untuk lokasi di ${hub.name}`)})
+- **Konsultasi WhatsApp**: [Hubungi Tim Konstruksi (0851-8300-2070)](https://wa.me/6285183002070?text=${encodeURIComponent(`Halo Agro Prima Greenhouse, saya ingin konsultasi kebutuhan ${archetype.serviceTitle} untuk lokasi di ${hub.name}`)})
 
 \`\`\`json
 {
