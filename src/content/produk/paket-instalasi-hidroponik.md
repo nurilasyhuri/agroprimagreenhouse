@@ -1,5 +1,5 @@
 ---
-title: 'Paket Instalasi Hidroponik NFT & DFT'
+title: 'Jasa & Paket Instalasi Hidroponik NFT & DFT'
 description: 'Paket instalasi hidroponik NFT & DFT modular pipa PVC food grade anti-lumut lengkap dengan pompa, tandon nutrisi, dan manifold pembagi aliran.'
 category: 'perlengkapan-greenhouse'
 price: 1850000

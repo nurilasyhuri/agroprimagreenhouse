@@ -1,5 +1,5 @@
 ---
-title: 'Pembangunan Greenhouse Baja Ringan Presisi 300 m² di Malang'
+title: 'Jasa Pembuatan Greenhouse Baja Ringan Presisi 300 m² di Malang'
 clientType: 'komersial'
 greenhouseType: 'Greenhouse Baja Ringan'
 locationCity: 'Kabupaten Malang'

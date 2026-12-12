@@ -32,10 +32,10 @@ export const FOOTER_PRODUCT_LINKS = [
 ];
 
 export const FOOTER_SERVICE_LINKS = [
-  { label: 'Greenhouse Galvanis', href: '/jasa/pembuatan-greenhouse/#galvanis' },
-  { label: 'Greenhouse Baja Ringan', href: '/jasa/pembuatan-greenhouse/#baja-ringan' },
-  { label: 'Greenhouse Bambu Awet', href: '/jasa/pembuatan-greenhouse/#bambu' },
-  { label: 'Tunnel Garam Prisma', href: '/jasa/pembuatan-greenhouse/#tunnel-garam' },
-  { label: 'Estimasi RAB Proyek', href: '/jasa/pembuatan-greenhouse/#kalkulator' },
+  { label: 'Jasa Pembuatan Greenhouse Galvanis', href: '/jasa/pembuatan-greenhouse/#galvanis' },
+  { label: 'Jasa Pembuatan Greenhouse Baja Ringan', href: '/jasa/pembuatan-greenhouse/#baja-ringan' },
+  { label: 'Jasa Pembuatan Greenhouse Bambu', href: '/jasa/pembuatan-greenhouse/#bambu' },
+  { label: 'Jasa Pembuatan Tunnel Garam', href: '/jasa/pembuatan-greenhouse/#tunnel-garam' },
+  { label: 'Estimasi RAB & Harga Greenhouse', href: '/jasa/pembuatan-greenhouse/#kalkulator' },
   { label: 'Jangkauan Luar Pulau', href: '/wilayah-layanan/' },
 ];

@@ -1,5 +1,5 @@
 ---
-title: 'Pembangunan Greenhouse Galvanis Melon Hidroponik 400 m² di Kota Batu'
+title: 'Jasa Pembuatan Greenhouse Galvanis Melon Hidroponik 400 m² di Kota Batu'
 clientType: 'komersial'
 greenhouseType: 'Greenhouse Galvanis'
 locationCity: 'Kota Batu'

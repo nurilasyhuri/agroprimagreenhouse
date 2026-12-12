@@ -1,5 +1,5 @@
 ---
-title: 'Paranet Tanaman 65% & 75% Shading Net'
+title: 'Jual Paranet Tanaman 65% & 75% Shading Net'
 description: 'Paranet peneduh tanaman kerapatan 65%, 75%, 85% bahan HDPE monofilament. Jaring shading net greenhouse dan persemaian bibit tahan panas dan anti getas.'
 category: 'perlengkapan-greenhouse'
 price: 950000

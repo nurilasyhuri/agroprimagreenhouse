@@ -1,5 +1,5 @@
 ---
-title: 'Spring Clip & Profil Lock Rangka Greenhouse'
+title: 'Jual Spring Clip & Profil Lock Rangka Greenhouse'
 description: 'Sistem pengunci profil lock C galvanis & kawat spring clip untuk menjepit plastik UV dan paranet ke rangka pipa greenhouse tanpa merobek lembaran plastik.'
 category: 'perlengkapan-greenhouse'
 price: 25000

@@ -1,5 +1,5 @@
 ---
-title: 'Instalasi Greenhouse Bambu Petung Awet 240 m² di Kedungkandang Malang'
+title: 'Jasa Pembuatan Greenhouse Bambu Petung Awet 240 m² di Kedungkandang Malang'
 clientType: 'petani-individu'
 greenhouseType: 'Greenhouse Bambu'
 locationCity: 'Kota Malang'
