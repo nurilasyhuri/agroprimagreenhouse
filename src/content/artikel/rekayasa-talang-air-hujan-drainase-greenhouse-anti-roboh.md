@@ -8,7 +8,9 @@ tags: ["talang air greenhouse", "drainase greenhouse", "konstruksi greenhouse", 
 heroImage: '/images/artikel/pemasangan-plastik-uv-greenhouse.webp'
 ---
 
-# Rekayasa Talang Air Hujan & Drainase Greenhouse: Cegah Struktur Ambruk Saat Musim Hujan
+## Jawaban Singkat
+
+> Pada greenhouse *multi-span*, **talang air hujan (*gutter*)** wajib didesain dengan **kemiringan pembuangan 1%–2%**, kapasitas pipa turun (*downspout*) sesuai luas bentang atap, dan bahan galvanis anti karat yang ditopang kolom kuat. Tanpa drainase yang terhitung, genangan air hujan di talang dapat menambah beban tonase mendadak dan memicu rangka ambruk.
 
 Penyebab nomor satu ambruknya konstruksi greenhouse multi-span (bentang ganda) di Indonesia bukanlah tiupan angin kencang, melainkan **kegagalan sistem drainase talang air hujan (*gutter failure*)**. Di iklim tropis dengan curah hujan ekstrem yang kerap mencapai 100–150 mm/jam, air hujan yang tertahan di lekukan talang tengah antar-kubah dapat mengakumulasi beban hingga ratusan kilogram per meter lari dalam hitungan menit.
 

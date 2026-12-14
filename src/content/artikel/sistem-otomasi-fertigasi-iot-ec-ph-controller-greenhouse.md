@@ -8,7 +8,9 @@ tags: ["fertigasi otomatis", "iot greenhouse", "ec meter otomatis", "irigasi tet
 heroImage: '/images/products/smart-farming-iot.webp'
 ---
 
-# Sistem Otomasi Fertigasi IoT: Kontrol EC & pH Otomatis Greenhouse Komersial
+## Jawaban Singkat
+
+> **Sistem otomasi fertigasi IoT** mengintegrasikan **sensor EC dan pH**, **dosing pump** (injeksi AB Mix & pH down/up), serta **mikrokontroler berjadwal** untuk menjaga kepekatan nutrisi dan pH air siraman tetap stabil otomatis. Solusi ini mencegah *root burn*, menghemat tenaga kerja, dan menjaga keseragaman mutu buah di greenhouse komersial.
 
 Dalam budidaya hortikultura presisi skala komersial (seperti melon golden, paprika, tomat beef, dan stroberi hidroponik), pemberian nutrisi pupuk dan air tidak lagi bisa mengandalkan perasaan atau takaran manual pekerja kebun. Kesalahan manusia dalam melarutkan pekatan pupuk A dan B bisa mengakibatkan kepekatan ion garam (*Electro Conductivity* / EC) melonjak drastis yang membakar akar rambut tanaman (*root burn*), atau sebaliknya: nilai EC drop yang membuat buah berukuran kerdil dan hambar.
 

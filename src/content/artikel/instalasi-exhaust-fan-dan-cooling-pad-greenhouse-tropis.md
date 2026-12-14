@@ -8,7 +8,9 @@ tags: ["cooling pad greenhouse", "exhaust fan greenhouse", "ventilasi greenhouse
 heroImage: '/images/greenhouse/greenhouse-baja-ringan.webp'
 ---
 
-# Panduan Instalasi Exhaust Fan & Evaporative Cooling Pad Greenhouse Tropis
+## Jawaban Singkat
+
+> Kombinasi **exhaust fan dan evaporative cooling pad (celdek)** mampu menurunkan suhu dalam greenhouse tropis sebesar **4°C–8°C** dibanding suhu luar. Prinsip utamanya adalah menghitung volume udara ruangan (P × L × T) untuk menentukan kapasitas CFM kipas dengan target **1 kali pertukaran udara per menit**, serta menempatkan *cooling pad* di sisi berlawanan secara rapat tanpa kebocoran udara.
 
 Tantangan nomor satu budidaya tanaman bernilai tinggi (melon premium, tomat ceri, paprika, dan selada hidroponik) di dataran rendah Indonesia adalah lonjakan suhu udara di dalam greenhouse yang kerap menembus 38°C hingga 42°C di siang hari. Suhu tinggi ini menyebabkan serbuk sari mati (*pollen sterility*), buah rontok, dan tanaman mengalami cekaman panas (*heat stress*) parah. Sistem pendinginan evaporatif (**wet cooling pad selulosa**) yang dikombinasikan dengan **exhaust fan industrial negative pressure** terbukti mampu menurunkan suhu ruang hingga 4°C–8°C di bawah suhu ambien luar ruangan.
 

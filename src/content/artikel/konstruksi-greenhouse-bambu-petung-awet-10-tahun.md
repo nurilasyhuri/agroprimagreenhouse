@@ -9,6 +9,10 @@ heroImage: '/images/greenhouse/greenhouse-bambu.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> **Greenhouse rangka bambu petung** dapat bertahan jauh lebih lama (hingga 5–10 tahun) apabila menggunakan **bambu petung tua berdiameter besar**, melalui proses **pengawetan rendam/difusi boraks-asam borat** untuk membasmi bubuk kayu, dipasang di atas umpak beton (tidak langsung menyentuh tanah lembap), dan beratap plastik UV 200 mikron dengan pengunci yang rapi.
+
 Bagi kelompok tani, pemula agribisnis, atau pengelola kebun edukasi yang memiliki keterbatasan modal investasi awal, membangun greenhouse rangka pipa galvanis atau baja ringan impor sering kali terasa di luar jangkauan anggaran. Namun, membiarkan tanaman hortikultura terpapar hujan deras dan serangan hama di lahan terbuka juga membawa risiko gagal panen yang sangat tinggi.
 
 **Greenhouse Rangka Bambu Petung Awet** adalah kompromi teknik terbaik: menghadirkan perlindungan iklim mikro yang setara dengan greenhouse baja, namun dengan biaya investasi awal yang **50% hingga 70% lebih terjangkau per meter perseginya**.

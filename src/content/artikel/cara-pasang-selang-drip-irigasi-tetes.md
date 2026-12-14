@@ -9,10 +9,23 @@ heroImage: '/images/artikel/irigasi-drip-kebun.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> **Cara pasang selang drip irigasi tetes 16mm** yang benar dimulai dari pemasangan pipa utama (PVC/HDPE) + filter disk/screen untuk mencegah penyumbatan, menyambungkan selang drip via konektor offtake sepanjang bedengan di bawah mulsa hitam perak, lalu menutup ujung selang dengan *end-plug* dan menguji tekanan pompa agar tetesan seragam dari pangkal hingga ujung.
+
 Sistem irigasi tetes (*drip irrigation*) telah menjadi standar utama bagi petani modern di Indonesia yang ingin memaksimalkan efisiensi air dan pupuk. Dibandingkan penyiraman manual konvensional yang menyita waktu dan boros tenaga kerja, irigasi drip mampu mengalirkan air dan nutrisi langsung ke perakaran tanaman dengan debit terukur.
 
 Berikut adalah panduan langkah demi langkah cara memasang [Selang Drip Irigasi 16mm](/produk/selang-drip-irigasi-16mm/) yang benar untuk bedengan lahan terbuka maupun di dalam greenhouse.
 
+
+## Ringkasan Komponen Instalasi Selang Drip 16mm
+
+| Komponen | Spesifikasi Umum | Fungsi di Sistem Irigasi |
+| --- | --- | --- |
+| Pipa Utama (Mainline) | PVC / HDPE 1–2 inch | Menyalurkan air bertekanan dari pompa ke sub-main |
+| Filter Irigasi | Disc / Screen Filter 120 mesh | Menyaring pasir & endapan pupuk agar lubang drip tidak mampet |
+| Selang Drip | PE 16mm (jarak lubang 20–30 cm) | Meneteskan air & nutrisi merata langsung ke akar |
+| Konektor & Penutup | Offtake valve + End-plug 16mm | Mengatur bukaan tiap bedengan & memudahkan *flushing* berkala |
 
 ## 1. Keuntungan Menggunakan Sistem Selang Drip
 

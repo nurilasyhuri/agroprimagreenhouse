@@ -9,10 +9,23 @@ heroImage: '/images/products/plastik-uv-greenhouse.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> **Plastik UV** berfungsi sebagai **atap kedap air hujan** sekaligus menyaring sinar UV berlebih sambil menjaga cahaya fotosintesis tetap tinggi (cocok untuk melon, tomat, sayuran daun). **Paranet (*shading net*)** berlubang dan tidak menahan air hujan, berfungsi **menurunkan intensitas cahaya & suhu** (cocok untuk anggrek, tanaman hias, pembibitan, atau dipasang sebagai lapisan peneduh di bawah plastik UV).
+
 Bagi praktisi pertanian hortikultura maupun pehobi tanaman yang baru pertama kali merancang greenhouse, pertanyaan seputar: *"Lebih baik menggunakan plastik UV atau jaring paranet?"* sering kali muncul.
 
 Secara teknis, **Plastik UV dan Paranet bukanlah produk yang saling menggantikan, melainkan memiliki fungsi fisiologis yang saling melengkapi**. Salah memilih material dapat menyebabkan tanaman kekurangan cahaya fotosintesis atau justru terbakar akibat panas ekstrem.
 
+
+## Tabel Perbandingan Cepat: Plastik UV vs Paranet
+
+| Kriteria | Plastik UV (200 Mikron) | Paranet (*Shading Net* 55%–75%) |
+| --- | --- | --- |
+| Bentuk Material | Lembaran plastik rapat (kedap air) | Jaring rajut berpori (tembus air & udara) |
+| Tahan Air Hujan | Ya (100% menahan hujan) | Tidak (air hujan tetap lolos) |
+| Fungsi Utama | Melindungi dari hujan, hama & radiasi UV | Mengurangi intensitas cahaya matahari & suhu |
+| Cocok Untuk | Melon, tomat, cabai, hidroponik, tunnel garam | Anggrek, tanaman hias, pembibitan, peneduh tambahan |
 
 ## 1. Fungsi Utama Plastik UV Greenhouse
 

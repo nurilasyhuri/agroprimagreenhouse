@@ -9,6 +9,10 @@ heroImage: '/images/greenhouse/selang-drip.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> Menghitung **kebutuhan irigasi tetes dan fertigasi greenhouse** dilakukan dengan rumus: **Total Populasi Tanaman × Kebutuhan Air Harian per Tanaman** (misal 1–2 liter/hari untuk melon dewasa), lalu dibagi debit *emitter/stick dripper* (umumnya 2 L/jam) untuk menentukan kapasitas pompa, ukuran pipa utama, dan jadwal penyiraman per zona.
+
 Pemberian larutan nutrisi pupuk hara pada sistem greenhouse modern tidak boleh lagi mengandalkan siraman manual gayung atau selang air taman. Selain memboroskan tenaga kerja, penyiraman manual menyebabkan fluktuasi EC (kepekatan hara) dan pH yang ekstrem di zona perakaran, memicu keretakan buah melon atau kekerdilan tanaman sayuran. Sistem fertigasi tetes (*drip irrigation*) otomatis adalah fondasi utama keberhasilan budidaya presisi.
 
 Namun, kendala yang sering dijumpai mandor di lapangan adalah: tanaman di ujung baris pipa airnya menetes lambat sementara tanaman di dekat tandon menetes terlalu deras. Hal ini timbul akibat kesalahan perhitungan debit, penurunan tekanan (*head loss*), dan pemilihan diameter pipa yang tidak seimbang.

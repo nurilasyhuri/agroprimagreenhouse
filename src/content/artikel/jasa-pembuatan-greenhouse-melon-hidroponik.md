@@ -9,6 +9,10 @@ heroImage: '/images/greenhouse/instalasi-hidroponik.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Standar **greenhouse melon hidroponik komersial** memerlukan **rangka pipa galvanis hot-dip** (mampu menahan beban gantung buah ± 1,5–2 kg per tanaman), tinggi tiang minimal **3,5–4 meter** dengan atap *monitor roof*, plastik UV 200 mikron 14%, insect net 50 mesh, serta sistem fertigasi tetes (*dutch bucket* / polybag) agar tingkat kemanisan (Brix) buah stabil.
+
 Budidaya melon hidroponik premium seperti varietas **Inthanon, Golden Aroma, Fujisawa, hingga New Kinanti** kini menjadi primadona agribisnis bernilai ekonomi tinggi di Indonesia. Namun, keberhasilan panen buah melon berkualitas ekspor dengan jaring (*net*) sempurna dan kadar kemanisan (*Brix*) di atas 13° sangat bergantung pada satu faktor fundamental: **kualitas konstruksi greenhouse yang menaunginya**.
 
 Melon adalah komoditas dengan nilai investasi tinggi yang sangat sensitif terhadap kelembapan berlebih, serangan hama mikro seperti kutu kebul (*Bemisia tabaci*) pembawa virus Gemini, serta terpaan hawa panas di siang hari.

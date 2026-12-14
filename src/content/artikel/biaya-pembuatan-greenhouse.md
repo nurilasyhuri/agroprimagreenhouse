@@ -9,6 +9,10 @@ heroImage: '/images/greenhouse/greenhouse-galvanis.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Biaya **jasa pembuatan greenhouse per meter persegi di Indonesia** ditentukan oleh pilihan rangka (bambu treatment paling ekonomis, baja ringan kelas menengah, pipa galvanis hot-dip kelas komersial 10–15+ tahun), ketebalan plastik UV 200 mikron, insect net 50 mesh, serta kelengkapan irigasi. Untuk mendapatkan angka RAB akurat, perhitungan wajib mempertimbangkan luas bangunan, tinggi tiang, arah angin, dan lokasi proyek.
+
 Salah satu pertanyaan paling mendasar yang sering diajukan oleh pemilik lahan dan calon investor agribisnis adalah: *"Berapa perkiraan biaya pembuatan greenhouse per meter persegi di Indonesia?"*
 
 Sebagai kontraktor aplikator dan penyedia material pertanian yang berbasis di Malang, kami selalu mengedukasi bahwa **biaya pembuatan greenhouse tidak dapat dipukul rata hanya dari luas lantai semata**. Kondisi topografi lahan, arah terpaan angin tropis, jenis komoditas (misal melon premium, sayuran daun, atau pembibitan), serta sistem irigasi yang dipilih sangat memengaruhi Rencana Anggaran Biaya (RAB) akhir.

@@ -9,12 +9,25 @@ heroImage: '/images/artikel/pemasangan-plastik-uv-greenhouse.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Kunci **memasang plastik UV greenhouse 200 mikron** agar kencang (*drum-tight*) dan tahan 3–5 tahun adalah memasangnya pada **pagi hari saat angin tenang**, memakai **profil lock C dan kawat spring clip** (bukan paku/kawat langsung), serta menarik plastik secara bertahap dari tengah menuju ujung rangka supaya tidak timbul kantong air hujan (*water pocketing*).
+
 Pemasangan atap [Plastik UV Greenhouse 200 Mikron](/produk/plastik-uv-greenhouse-14/) merupakan tahapan paling krusial dalam konstruksi greenhouse pertanian. Plastik UV yang dipasang terlalu kendur akan menjadi kantong penampung air hujan (*water pocketing*), bergetar keras saat tertiup angin kencang, dan cepat aus atau robek pada titik gesekan rangka.
 
 Sebaliknya, plastik UV yang dipasang kencang sempurna (*drum-tight*) menggunakan teknik dan perlengkapan yang benar akan tahan terhadap hempasan badai angin tropis dan bertahan optimal 3 hingga 5 tahun.
 
 Berikut adalah panduan teknik pemasangan plastik UV standar aplikator profesional **Agro Prima Greenhouse**.
 
+
+## Ringkasan Spesifikasi Material Pasang Plastik UV
+
+| Komponen | Spesifikasi Standar | Fungsi Utama |
+| --- | --- | --- |
+| Plastik UV | 200 mikron, UV 14% / 20% | Atap pelindung hujan & radiasi UV, umur pakai 3–5 tahun |
+| Pengunci Utama | Profil Lock C + Kawat Spring Clip | Menjepit plastik kencang merata tanpa melubangi lembaran |
+| Waktu Pemasangan | Pagi hari (06.00–09.30 WIB) | Angin tenang & plastik tidak memuai berlebih saat ditarik |
+| Pelindung Rangka | Cat zinc-rich / isolasi busa tipis | Mencegah panas rangka besi mempercepat getasnya plastik |
 
 ## 1. Alat & Perlengkapan yang Wajib Disiapkan
 

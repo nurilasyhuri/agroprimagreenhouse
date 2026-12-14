@@ -9,6 +9,10 @@ heroImage: '/images/greenhouse/instalasi-hidroponik.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> **Greenhouse hidroponik sayuran daun komersial** (selada, pakcoy, kailan) di iklim tropis wajib memiliki **tinggi tiang minimal 3,5 meter**, ventilasi *monitor roof* lebar, atap plastik UV 200 mikron + opsi paranet geser untuk mencegah suhu di atas 32°C (pemicu *bolting* dan *tip burn*), serta insect net 50 mesh untuk meminimalkan pestisida.
+
 Membangun instalasi budidaya hidroponik sayuran daun komersial (seperti selada butterhead, romania, pakcoy, kailan, dan bayam Jepang) di iklim tropis Indonesia memerlukan perencanaan greenhouse yang sangat presisi. Kesalahan paling umum yang sering dilakukan pemula adalah menganggap semua greenhouse sama fungsinya. Faktanya, sayuran daun sangat rentan terhadap penyakit busuk akar (*Pythium*), tip burn akibat kelembapan tinggi, dan tanaman mekar memanjang (*bolting*) karena akumulasi suhu panas yang terperangkap di bawah atap.
 
 Sebagai perancang dan aplikator spesialis [jasa pembuatan greenhouse](/jasa/pembuatan-greenhouse/) yang berpusat di Malang, **Agro Prima Greenhouse** menyusun standar spesifikasi konstruksi greenhouse hidroponik sayuran daun siap produksi berikut ini.

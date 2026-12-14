@@ -9,6 +9,10 @@ heroImage: '/images/greenhouse/insect-net.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> Untuk greenhouse hortikultura tropis (melon, cabai, tomat, pembibitan), **insect net 50 mesh** adalah standar optimal karena lubang jaringnya cukup rapat untuk menahan **kutu kebul (*Bemisia tabaci*)** pembawa virus kuning sekaligus tetap mengalirkan sirkulasi udara—wajib dipadukan dengan ventilasi atap *monitor roof* agar suhu ruangan tidak pengap.
+
 Dalam rekayasa konstruksi greenhouse modern, dinding samping tidak boleh dibuat dari plastik padat kedap udara, melainkan menggunakan kasa serangga (*insect screen / insect net*). Namun, menentukan kerapatan anyaman kasa (ukuran *mesh*) sering kali menjadi dilema di lapangan: jika anyaman terlalu renggang serangga mikro tetap leluasa masuk, sedangkan jika terlalu rapat sirkulasi udara terhambat dan greenhouse menjadi oven pembakar tanaman.
 
 Standar baku industri pertanian presisi saat ini menempatkan **[Kasa Insect Net 50 Mesh](/produk/insectnet-kasa-greenhouse/)** sebagai titik keseimbangan paling ideal antara proteksi serangga vektor virus dan kelancaran sirkulasi udara alami.

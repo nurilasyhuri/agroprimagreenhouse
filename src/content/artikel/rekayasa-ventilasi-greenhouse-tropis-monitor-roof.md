@@ -9,6 +9,10 @@ heroImage: '/images/greenhouse/greenhouse-galvanis.webp'
 featured: false
 ---
 
+## Jawaban Singkat
+
+> Atap **Monitor Roof (atap bertingkat)** menurunkan suhu panas di dalam greenhouse tropis secara pasif melalui **efek cerobong (*chimney effect*)**: udara panas naik dan keluar lewat celah atas setinggi 80–120 cm yang ditutup insect net, sementara udara lebih sejuk masuk dari dinding samping—hemat listrik tanpa harus selalu mengandalkan *exhaust fan*.
+
 Tantangan nomor satu bagi para pelaku budidaya pertanian terlindung (*protected agriculture*) di Indonesia adalah tingginya akumulasi suhu udara di dalam greenhouse saat tengah hari. Suhu lingkungan luar yang berkisar antara 32°C–34°C bisa dengan mudah melonjak hingga 40°C–45°C di dalam greenhouse tanpa ventilasi atap yang tepat. Kondisi ini merusak klorofil, menggagalkan penyerbukan bunga, dan memicu dehidrasi parah pada tanaman hortikultura.
 
 Sistem atap **Monitor Roof (Model Atap Bertingkat / Cerobong Atas)** adalah solusi rekayasa arsitektur paling teruji untuk mengevakuasi hawa panas secara alami tanpa perlu bergantung pada kipas blower (*exhaust fan*) bertenaga listrik besar yang boros biaya operasional bulanan.

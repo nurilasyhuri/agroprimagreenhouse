@@ -9,10 +9,23 @@ heroImage: '/images/greenhouse/tunnel-garam-greenhouse.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> **Tunnel garam (prisma garam)** bekerja dengan prinsip penguapan tertutup memakai **plastik UV 200 mikron** di bagian atap dan **geomembrane HDPE** di dasar meja kristalisasi. Sistem ini meningkatkan suhu ruang penguapan, melindungi panen dari hujan mendadak, serta menghasilkan kristal garam lebih putih bersih dengan siklus panen lebih cepat dibanding tambak terbuka.
+
 Petani garam konvensional di pesisir Indonesia kerap menghadapi kendala musim kemarau basah atau hujan mendadak yang merusak kristalisasi air tua (*brine*) di meja tambak terbuka. 
 
 Inovasi **Tunnel Garam (Prisma Garam)** berbasis teknologi konstruksi greenhouse menghadirkan terobosan besar bagi sentra garam di Madura, Pantura Jawa, Nusa Tenggara, dan Sulawesi.
 
+
+## Perbandingan Tambak Garam Terbuka vs Tunnel Garam Prisma
+
+| Aspek | Tambak Garam Terbuka | Tunnel Garam Prisma (Geomembrane + UV) |
+| --- | --- | --- |
+| Ketahanan Hujan | Produksi berhenti saat hujan | Tetap terlindungi & kristalisasi berlanjut |
+| Kebersihan Kristal | Mudah tercampur tanah & debu | Lebih putih bersih karena alas Geomembrane HDPE |
+| Suhu Penguapan | Mengikuti udara luar | Lebih tinggi (efek rumah kaca mempercepat penguapan) |
+| Material Utama | Lahan tanah biasa | Rangka PVC/Galvanis + Plastik UV 200 mikron + HDPE |
 
 ## 1. Keunggulan Teknologi Tunnel Garam
 

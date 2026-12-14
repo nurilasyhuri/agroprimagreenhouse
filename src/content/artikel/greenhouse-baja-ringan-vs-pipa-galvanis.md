@@ -9,6 +9,10 @@ heroImage: '/images/greenhouse/greenhouse-baja-ringan.webp'
 featured: true
 ---
 
+## Jawaban Singkat
+
+> Pilih **greenhouse baja ringan** jika anggaran kelas menengah, bentang standar (≤ 6–8 m), dan fokus pada sayuran daun atau instalasi cepat (umur pakai 7–10 tahun). Pilih **greenhouse pipa galvanis hot-dip** untuk skala komersial, bentang lebar, budidaya melon/tomat dengan beban gantung buah berat, serta daerah angin kencang (umur pakai 10–15+ tahun).
+
 Saat merencanakan pembangunan greenhouse pertanian modern, keputusan paling penting yang menentukan ketahanan investasi Anda adalah: **memilih jenis material rangka utama**. Dua material yang paling sering dibandingkan oleh para petani, pengusaha agribisnis, dan pemilik kebun adalah **baja ringan (profil kanal C & reng zincalume)** versus **pipa besi galvanis hot-dip**.
 
 Masing-masing material memiliki karakteristik teknis, tingkat ketahanan beban, dan profil biaya yang berbeda. Memilih material yang keliru bukan hanya membuat anggaran membengkak, namun dapat berisiko fatal jika struktur gagal menahan terpaan angin badai tropis atau beban gantung tanaman.
