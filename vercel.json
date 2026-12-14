@@ -87,6 +87,11 @@
       "permanent": true
     },
     {
+      "source": "/artikel/kontraktor-greenhouse-pipa-galvanis-multi-span-melon-bogor-puncak/?",
+      "destination": "/artikel/jasa-pembuatan-greenhouse-melon-hidroponik/",
+      "permanent": true
+    },
+    {
       "source": "/artikel/kontraktor-greenhouse-pipa-galvanis-multi-span-melon-cianjur-sukabumi/?",
       "destination": "/artikel/jasa-pembuatan-greenhouse-melon-hidroponik/",
       "permanent": true
@@ -124,6 +129,11 @@
     {
       "source": "/artikel/pembuatan-greenhouse-baja-ringan-sayuran-daun-hidroponik-pangalengan-garut/?",
       "destination": "/artikel/spesifikasi-greenhouse-hidroponik-sayuran-daun-komersial/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sistem-fertigasi-tetes-dutch-bucket-greenhouse-paprika-melon-cianjur-sukabumi/?",
+      "destination": "/artikel/perhitungan-kebutuhan-irigasi-tetes-fertigasi-greenhouse/",
       "permanent": true
     },
     {

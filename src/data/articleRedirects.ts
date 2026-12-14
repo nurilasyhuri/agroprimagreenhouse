@@ -44,6 +44,8 @@ export const ARTICLE_REDIRECTS: Record<string, string> = {
     'panduan-konstruksi-tunnel-garam',
 
   // Galvanis multi-span melon pillar
+  'kontraktor-greenhouse-pipa-galvanis-multi-span-melon-bogor-puncak':
+    'jasa-pembuatan-greenhouse-melon-hidroponik',
   'kontraktor-greenhouse-pipa-galvanis-multi-span-melon-cianjur-sukabumi':
     'jasa-pembuatan-greenhouse-melon-hidroponik',
   'kontraktor-greenhouse-pipa-galvanis-multi-span-melon-lembang-bandung-barat':
@@ -64,6 +66,8 @@ export const ARTICLE_REDIRECTS: Record<string, string> = {
     'spesifikasi-greenhouse-hidroponik-sayuran-daun-komersial',
 
   // Fertigasi tetes dutch bucket pillar
+  'sistem-fertigasi-tetes-dutch-bucket-greenhouse-paprika-melon-cianjur-sukabumi':
+    'perhitungan-kebutuhan-irigasi-tetes-fertigasi-greenhouse',
   'sistem-fertigasi-tetes-dutch-bucket-greenhouse-paprika-melon-lembang-bandung-barat':
     'perhitungan-kebutuhan-irigasi-tetes-fertigasi-greenhouse',
   'sistem-fertigasi-tetes-dutch-bucket-greenhouse-paprika-melon-malang-batu':
