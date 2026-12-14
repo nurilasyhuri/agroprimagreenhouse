@@ -1,11 +1,11 @@
 ---
 title: 'Jasa Pembuatan & Kontraktor Greenhouse Kaca Tempered vs Polikarbonat untuk Agrowisata & Riset Komersial'
-description: 'Komparasi teknis greenhouse kaca tempered vs polikarbonat untuk destinasi agrowisata dan laboratorium riset: transmisi cahaya, kekuatan struktur, dan biaya investasi.'
+description: 'Komparasi teknis greenhouse kaca tempered vs polikarbonat untuk agrowisata dan riset: transmisi cahaya, kekuatan struktur, dan biaya investasi.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Teknis Agro Prima Greenhouse'
 category: 'Konstruksi & Material'
 tags: ["greenhouse kaca", "greenhouse polikarbonat", "agrowisata", "konstruksi greenhouse", "jasa pembuatan greenhouse", "kontraktor greenhouse profesional", "harga pembuatan greenhouse per m2", "jasa bangun greenhouse galvanis"]
-heroImage: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80'
+heroImage: '/images/greenhouse/greenhouse-galvanis.webp'
 ---
 
 # Greenhouse Kaca Tempered vs Polikarbonat untuk Agrowisata & Riset Komersial

@@ -36,3 +36,4 @@ User-agent: Applebot
 Allow: /
 
 Sitemap: https://agroprimagreenhouse.com/sitemap-index.xml
+Sitemap: https://agroprimagreenhouse.com/sitemap-artikel.xml

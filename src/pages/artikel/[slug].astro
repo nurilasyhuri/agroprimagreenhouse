@@ -4,6 +4,7 @@ import Breadcrumb from '../../components/common/Breadcrumb.astro';
 import { getBreadcrumbSchema, getArticleSchema } from '../../utils/seo';
 import { getCollection } from 'astro:content';
 import { getArticleBySlug, getPublishedArticles } from '../../db/queries';
+import { ARTICLE_REDIRECTS } from '../../data/articleRedirects';
 import { formatIndonesianDate } from '../../utils/date';
 import { marked } from 'marked';
 
@@ -17,7 +18,13 @@ Astro.response.headers.set(
 
 const { slug } = Astro.params;
 if (!slug) {
-  return Astro.redirect('/artikel/', 302);
+  return Astro.redirect('/artikel/', 301);
+}
+
+// 0. Consolidate legacy city-swapped doorway URLs via permanent 301 redirect
+const redirectTarget = ARTICLE_REDIRECTS[slug];
+if (redirectTarget) {
+  return Astro.redirect(`/artikel/${redirectTarget}/`, 301);
 }
 
 // 1. Fetch from Neon Postgres
@@ -77,7 +84,16 @@ if (dbArticle) {
 }
 
 if (!articleData) {
-  return Astro.redirect('/404', 302);
+  return new Response(
+    `<!doctype html><html lang="id"><head><meta charset="utf-8"/><meta name="robots" content="noindex, nofollow"/><title>Artikel Tidak Ditemukan - Agro Prima Greenhouse</title></head><body style="font-family:sans-serif;max-width:600px;margin:4rem auto;padding:0 1rem;color:#18181b"><h1>404 - Artikel Tidak Ditemukan</h1><p>Halaman artikel yang Anda cari tidak tersedia atau telah dipindahkan.</p><p><a href="/artikel/">Kembali ke Daftar Artikel &amp; Panduan</a> &middot; <a href="/">Beranda</a></p></body></html>`,
+    {
+      status: 404,
+      headers: {
+        'Content-Type': 'text/html; charset=utf-8',
+        'Cache-Control': 'public, s-maxage=60',
+      },
+    }
+  );
 }
 
 // Fetch related articles
@@ -93,7 +109,7 @@ let relatedArticles: Array<{
 
 if (allPublished && allPublished.length > 0) {
   relatedArticles = allPublished
-    .filter((a) => a.slug !== articleData?.slug)
+    .filter((a) => a.slug !== articleData?.slug && !ARTICLE_REDIRECTS[a.slug])
     .slice(0, 2)
     .map((a) => ({
       slug: a.slug,

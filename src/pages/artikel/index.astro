@@ -5,6 +5,7 @@ import { getCollectionPageSchema, getBreadcrumbSchema } from '../../utils/seo';
 import { getCollection } from 'astro:content';
 import { formatIndonesianDate, parseIndonesianDate } from '../../utils/date';
 import { getPublishedArticles } from '../../db/queries';
+import { ARTICLE_REDIRECTS } from '../../data/articleRedirects';
 
 export const prerender = false;
 
@@ -58,6 +59,8 @@ if (contentArticles && contentArticles.length > 0) {
     }))
   );
 }
+
+finalArticles = finalArticles.filter((a) => !ARTICLE_REDIRECTS[a.slug]);
 
 finalArticles.sort(
   (a, b) =>

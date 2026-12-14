@@ -1,11 +1,11 @@
 ---
 title: 'Jasa Pembuatan & Kontraktor Rekayasa Talang Air Hujan & Drainase Greenhouse: Cegah Struktur Ambruk Saat Musim Hujan'
-description: 'Panduan teknis menghitung kapasitas debit talang air hujan greenhouse, kemiringan pipa buang, dan penahan beban air untuk mencegah atap jebol dan struktur pipa roboh.'
+description: 'Panduan menghitung kapasitas debit talang air hujan greenhouse, kemiringan pipa buang, dan penahan beban air untuk mencegah atap dan rangka roboh.'
 publishDate: '02 November 2026'
 author: 'Tim Teknis Agro Prima Greenhouse'
 category: 'Konstruksi & Material'
 tags: ["talang air greenhouse", "drainase greenhouse", "konstruksi greenhouse", "atap greenhouse", "jasa pembuatan greenhouse", "kontraktor greenhouse profesional", "harga pembuatan greenhouse per m2", "jasa bangun greenhouse galvanis"]
-heroImage: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80'
+heroImage: '/images/artikel/pemasangan-plastik-uv-greenhouse.webp'
 ---
 
 # Rekayasa Talang Air Hujan & Drainase Greenhouse: Cegah Struktur Ambruk Saat Musim Hujan

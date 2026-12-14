@@ -23,7 +23,12 @@ export function getLocalBusinessSchema() {
       'Jasa Pembuatan Greenhouse Malang Agro Prima Greenhouse',
     ],
     url: `${CANONICAL_BASE}/`,
-    logo: `${CANONICAL_BASE}/favicon.svg`,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${CANONICAL_BASE}/images/og/default-og.jpg`,
+      width: 1200,
+      height: 630,
+    },
     image: [
       `${CANONICAL_BASE}/images/hero/hero-greenhouse.webp`,
       `${CANONICAL_BASE}/images/og/default-og.jpg`,
@@ -333,7 +338,9 @@ export function getArticleSchema(article: {
     description: article.description,
     image: imageUrl,
     author: {
-      '@type': 'Person',
+      '@type': /^(tim|team|agro\s+prima)/i.test(article.author || 'Tim Ahli Agro Prima Greenhouse')
+        ? 'Organization'
+        : 'Person',
       name: article.author || 'Tim Ahli Agro Prima Greenhouse',
       url: `${CANONICAL_BASE}/tentang-kami/`,
     },

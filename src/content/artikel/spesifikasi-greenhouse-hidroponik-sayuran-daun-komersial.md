@@ -1,6 +1,6 @@
 ---
 title: 'Jasa Instalasi & Paket Greenhouse Hidroponik Sayuran Daun Komersial: Standar Rangka & Sirkulasi'
-description: 'Panduan teknis spesifikasi konstruksi greenhouse hidroponik sayuran daun (selada, pakcoy, kangkung) skala komersial. Rangka pipa galvanis, atap plastik UV, dan mitigasi hawa panas tropis.'
+description: 'Spesifikasi konstruksi greenhouse hidroponik sayuran daun komersial (selada, pakcoy, kangkung): rangka galvanis, plastik UV, dan mitigasi panas.'
 publishDate: '31 Oktober 2026'
 author: 'Tim Ahli Agro Prima Greenhouse'
 category: 'Konstruksi & Budidaya'

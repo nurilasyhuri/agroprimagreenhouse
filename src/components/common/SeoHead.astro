@@ -131,13 +131,19 @@ const formattedJsonLd = jsonLd
 <meta property="og:image:alt" content={formattedTitle} />
 <meta property="og:site_name" content={siteName} />
 <meta property="og:locale" content="id_ID" />
+{type === 'article' && (
+  <>
+    <meta property="article:author" content={author} />
+    <meta property="article:publisher" content={domain} />
+  </>
+)}
 
 <!-- Twitter -->
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:url" content={canonicalUrl} />
-<meta property="twitter:title" content={formattedTitle} />
-<meta property="twitter:description" content={sanitizedDescription} />
-<meta property="twitter:image" content={fullImageUrl} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content={canonicalUrl} />
+<meta name="twitter:title" content={formattedTitle} />
+<meta name="twitter:description" content={sanitizedDescription} />
+<meta name="twitter:image" content={fullImageUrl} />
 
 <!-- Preload Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />

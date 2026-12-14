@@ -1,11 +1,11 @@
 ---
 title: 'Jasa Instalasi & Paket Sistem Otomasi Fertigasi IoT: Kontrol EC & pH Otomatis Greenhouse Komersial'
-description: 'Panduan penerapan sistem fertigasi otomatis berbasis IoT di greenhouse modern: dosing pump presisi, probe sensor EC dan pH industri, serta penjadwalan irigasi presisi.'
+description: 'Panduan penerapan sistem fertigasi otomatis berbasis IoT di greenhouse: dosing pump presisi, sensor EC dan pH industri, serta jadwal irigasi.'
 publishDate: '03 November 2026'
 author: 'Tim Teknis Agro Prima Greenhouse'
 category: 'Sistem Iklim & Otomasi'
 tags: ["fertigasi otomatis", "iot greenhouse", "ec meter otomatis", "irigasi tetes otomatis", "jasa instalasi irigasi greenhouse", "jual sistem fertigasi hidroponik", "harga paket irigasi tetes", "kontraktor greenhouse otomatis"]
-heroImage: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80'
+heroImage: '/images/products/smart-farming-iot.webp'
 ---
 
 # Sistem Otomasi Fertigasi IoT: Kontrol EC & pH Otomatis Greenhouse Komersial

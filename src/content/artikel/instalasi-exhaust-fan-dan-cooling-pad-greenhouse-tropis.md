@@ -5,7 +5,7 @@ publishDate: '01 November 2026'
 author: 'Tim Teknis Agro Prima Greenhouse'
 category: 'Sistem Iklim & Otomasi'
 tags: ["cooling pad greenhouse", "exhaust fan greenhouse", "ventilasi greenhouse", "suhu greenhouse", "jasa instalasi irigasi greenhouse", "jual sistem fertigasi hidroponik", "harga paket irigasi tetes", "kontraktor greenhouse otomatis"]
-heroImage: 'https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=1200&q=80'
+heroImage: '/images/greenhouse/greenhouse-baja-ringan.webp'
 ---
 
 # Panduan Instalasi Exhaust Fan & Evaporative Cooling Pad Greenhouse Tropis

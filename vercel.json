@@ -4,5 +4,142 @@
       "path": "/api/cron/publish",
       "schedule": "0 0 * * *"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/artikel/greenhouse-bambu-petung-awet-10-tahun-treatment-organik-cianjur-sukabumi/?",
+      "destination": "/artikel/konstruksi-greenhouse-bambu-petung-awet-10-tahun/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/greenhouse-bambu-petung-awet-10-tahun-treatment-organik-lembang-bandung-barat/?",
+      "destination": "/artikel/konstruksi-greenhouse-bambu-petung-awet-10-tahun/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/greenhouse-bambu-petung-awet-10-tahun-treatment-organik-malang-batu/?",
+      "destination": "/artikel/konstruksi-greenhouse-bambu-petung-awet-10-tahun/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/greenhouse-bambu-petung-awet-10-tahun-treatment-organik-pangalengan-garut/?",
+      "destination": "/artikel/konstruksi-greenhouse-bambu-petung-awet-10-tahun/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/greenhouse-kaca-tempered-polikarbonat-agrowisata-botani-cianjur-sukabumi/?",
+      "destination": "/artikel/greenhouse-kaca-tempered-vs-polikarbonat-agrowisata/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/greenhouse-kaca-tempered-polikarbonat-agrowisata-botani-lembang-bandung-barat/?",
+      "destination": "/artikel/greenhouse-kaca-tempered-vs-polikarbonat-agrowisata/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/greenhouse-kaca-tempered-polikarbonat-agrowisata-botani-malang-batu/?",
+      "destination": "/artikel/greenhouse-kaca-tempered-vs-polikarbonat-agrowisata/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/greenhouse-kaca-tempered-polikarbonat-agrowisata-botani-pangalengan-garut/?",
+      "destination": "/artikel/greenhouse-kaca-tempered-vs-polikarbonat-agrowisata/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/instalasi-exhaust-fan-cooling-pad-celdek-greenhouse-tropis-cianjur-sukabumi/?",
+      "destination": "/artikel/instalasi-exhaust-fan-dan-cooling-pad-greenhouse-tropis/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/instalasi-exhaust-fan-cooling-pad-celdek-greenhouse-tropis-lembang-bandung-barat/?",
+      "destination": "/artikel/instalasi-exhaust-fan-dan-cooling-pad-greenhouse-tropis/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/instalasi-exhaust-fan-cooling-pad-celdek-greenhouse-tropis-malang-batu/?",
+      "destination": "/artikel/instalasi-exhaust-fan-dan-cooling-pad-greenhouse-tropis/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/instalasi-exhaust-fan-cooling-pad-celdek-greenhouse-tropis-pangalengan-garut/?",
+      "destination": "/artikel/instalasi-exhaust-fan-dan-cooling-pad-greenhouse-tropis/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/konstruksi-tunnel-garam-geomembran-solar-dryer-dome-cianjur-sukabumi/?",
+      "destination": "/artikel/panduan-konstruksi-tunnel-garam/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/konstruksi-tunnel-garam-geomembran-solar-dryer-dome-lembang-bandung-barat/?",
+      "destination": "/artikel/panduan-konstruksi-tunnel-garam/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/konstruksi-tunnel-garam-geomembran-solar-dryer-dome-malang-batu/?",
+      "destination": "/artikel/panduan-konstruksi-tunnel-garam/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/konstruksi-tunnel-garam-geomembran-solar-dryer-dome-pangalengan-garut/?",
+      "destination": "/artikel/panduan-konstruksi-tunnel-garam/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/kontraktor-greenhouse-pipa-galvanis-multi-span-melon-cianjur-sukabumi/?",
+      "destination": "/artikel/jasa-pembuatan-greenhouse-melon-hidroponik/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/kontraktor-greenhouse-pipa-galvanis-multi-span-melon-lembang-bandung-barat/?",
+      "destination": "/artikel/jasa-pembuatan-greenhouse-melon-hidroponik/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/kontraktor-greenhouse-pipa-galvanis-multi-span-melon-malang-batu/?",
+      "destination": "/artikel/jasa-pembuatan-greenhouse-melon-hidroponik/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/kontraktor-greenhouse-pipa-galvanis-multi-span-melon-pangalengan-garut/?",
+      "destination": "/artikel/jasa-pembuatan-greenhouse-melon-hidroponik/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/pembuatan-greenhouse-baja-ringan-sayuran-daun-hidroponik-cianjur-sukabumi/?",
+      "destination": "/artikel/spesifikasi-greenhouse-hidroponik-sayuran-daun-komersial/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/pembuatan-greenhouse-baja-ringan-sayuran-daun-hidroponik-lembang-bandung-barat/?",
+      "destination": "/artikel/spesifikasi-greenhouse-hidroponik-sayuran-daun-komersial/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/pembuatan-greenhouse-baja-ringan-sayuran-daun-hidroponik-malang-batu/?",
+      "destination": "/artikel/spesifikasi-greenhouse-hidroponik-sayuran-daun-komersial/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/pembuatan-greenhouse-baja-ringan-sayuran-daun-hidroponik-pangalengan-garut/?",
+      "destination": "/artikel/spesifikasi-greenhouse-hidroponik-sayuran-daun-komersial/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sistem-fertigasi-tetes-dutch-bucket-greenhouse-paprika-melon-lembang-bandung-barat/?",
+      "destination": "/artikel/perhitungan-kebutuhan-irigasi-tetes-fertigasi-greenhouse/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sistem-fertigasi-tetes-dutch-bucket-greenhouse-paprika-melon-malang-batu/?",
+      "destination": "/artikel/perhitungan-kebutuhan-irigasi-tetes-fertigasi-greenhouse/",
+      "permanent": true
+    },
+    {
+      "source": "/artikel/sistem-fertigasi-tetes-dutch-bucket-greenhouse-paprika-melon-pangalengan-garut/?",
+      "destination": "/artikel/perhitungan-kebutuhan-irigasi-tetes-fertigasi-greenhouse/",
+      "permanent": true
+    }
   ]
 }
