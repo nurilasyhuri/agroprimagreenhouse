@@ -25,9 +25,9 @@ export function getLocalBusinessSchema() {
     url: `${CANONICAL_BASE}/`,
     logo: {
       '@type': 'ImageObject',
-      url: `${CANONICAL_BASE}/images/og/default-og.jpg`,
-      width: 1200,
-      height: 630,
+      url: `${CANONICAL_BASE}/images/logo-agroprima.png`,
+      width: 1536,
+      height: 1024,
     },
     image: [
       `${CANONICAL_BASE}/images/hero/hero-greenhouse.webp`,
